@@ -1,6 +1,7 @@
 [user]
 	email = me@binarycodes.io
 	name = Sujoy Das
+	signingkey = key::sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIJHdL2y5H858YdupRbQSkSfJX5aJt1Idksss40ZR1ZLeAAAACnNzaDpnaXRodWI=
 [core]
 	editor = vim
 [commit]
