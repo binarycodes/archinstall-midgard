@@ -1,9 +1,9 @@
 [user]
 	email = me@binarycodes.io
 	name = Sujoy Das
-	signingkey = /home/sujoy/.ssh/id_github_binarycodes.pub
+	signingkey = /home/sujoy/.ssh/id_ed25519_sk_rk_github_binarycodes.pub
 [core]
-	sshCommand = ssh -i ~/.ssh/id_github_binarycodes
+	sshCommand = ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_sk_rk_github_binarycodes.pub
 	editor = vim
 [commit]
 	gpgsign = true

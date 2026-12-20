@@ -39,6 +39,7 @@ packages:
   - awww # An Answer to your Wayland Wallpaper Woes
   - bash-language-server # Bash language server implementation based on Tree Sitter and its grammar for Bash
   - bitwarden # A secure and free password manager for all of your devices
+  - bluetui # TUI for managing bluetooth devices
   - btop # A monitor of system resources, bpytop ported to C++
   - cmake # A cross-platform open-source make system
   - cups # OpenPrinting CUPS - daemon package
@@ -67,6 +68,7 @@ packages:
   - jdk21-openjdk # OpenJDK Java 21 development kit
   - jq # Command-line JSON processor
   - languagetool # An open source language checker
+  - libfido2 # Library functionality for FIDO 2.0, including communication with a device over USB
   - mako # Lightweight notification daemon for Wayland
   - man-db # A utility for reading man pages
   - man-pages # Linux man pages
@@ -140,7 +142,7 @@ pacman_keys:
 
 url_packages:
   - name: ssh-keysign
-    url: https://github.com/binarycodes/ssh-key-signer/releases/download/v0.0.10/ssh-keysign-0.0.10-1-x86_64.pkg.tar.zst
+    url: https://github.com/cloudyhomelab/ssh-key-signer/releases/download/v0.1.0/ssh-keysign-0.1.0-1-x86_64.pkg.tar.zst
 
 aur_packages:
   - infisical-bin # The official Infisical CLI
@@ -159,10 +161,11 @@ system_services:
   - rtkit-daemon
 
 user_services:
+  - emacs
   - pipewire
   - pipewire-pulse
+  - ssh-agent
   - wireplumber
-  - emacs
 
 gsettings:
   org.gnome.desktop.interface:
